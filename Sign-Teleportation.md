@@ -1,0 +1,1 @@
+This Plugin Allows teleportation by clicking on a sign. When clicking on the sign a payment will be made to the creator of the sign. By entering ```/signclickpos```. The teleportation location will be set to the location were the player is, when the command is executed. Afterwards a sign can be set, by setting the first line to ```[sign_tp]```, the sign will be set up correctly.
