@@ -1,0 +1,1 @@
+```signclick.staff``` is the permission needed for performing staff actions
