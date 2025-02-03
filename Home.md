@@ -10,3 +10,4 @@ Welcome to the SignClick Plugin wiki
 - [What is SignClick?](https://github.com/klanting/Personal-2022-Spring-SignClick/wiki/What-is-SignClick)
 
 # Content
+- [Country](https://github.com/klanting/Personal-2022-Spring-SignClick/wiki/Country)
