@@ -17,5 +17,22 @@ Depending on the category parameter, different behaviour will occur.
 | sell        |  ```/company sell <stockname> <amount> ```  | Sell shares of the specified company |
 | spendable        |  ```/company spendable <stockname> ```  | A company, can not spend its entire value at once, it is limited by 'spendable', this retrieves how much spendable remains. |
 | transfer        |  ```/company transfer <stockname> <playername> <amount> ```  | Transfer shares of a company to another player |
-
+| get_support        |  ```/company get_support <stockname> [player_name] ```  | See who the provided player supports as CEO, (neutral refers to current CEO) |
+| support        |  ```/company support <stockname> <playername> ```  | Change CEO support to provided player |
+| open_trade        |  ```/company open_trade <stockname> [TRUE/FALSE] ```  | Change company open trade status. (Open Trade: players can buy infinite amount of shares) |
+| markettop        |  ```/company markettop ```  | Get ranking of companies based on shares available to buy |
+| market        |  ```/company market ```  | Open company market buy/sell interface |
+| menu        |  ```/company menu ```  | Open company management menu |
+| portfolio        |  ```/company portfolio [player] ```  | Get the share portfolio of a player |
+| transact        |  ```/company transact <stockname> <target_company> <amount> ```  | Transfer money from a company to another company |
+| get_buy_price        |  ```/company get_buy_price <stockname> [amount] ```  | Get the cost for buying the specified shares |
+| get_sell_price        |  ```/company get_sell_price <stockname> [amount] ```  | Get the earnings for selling the specified shares |
+| send_contract_ctc        |  ```/company send_contract_ctc <owncompany> <othercompany> <amount> <weeks> [reason] ```  | Send a contract request for Company2Company contract |
+| sign_contract_ctc       |  ```/company sign_contract_ctc <owncompany> ```  | Sign a contract for Company2Company contract (The signer is paying) |
+| send_contract_ctp        |  ```/company send_contract_ctp <othercompany> <amount> <weeks> [reason] ```  | Send a contract request for Company2Player contract |
+| sign_contract_ctp       |  ```/company sign_contract_ctp <owncompany> ```  | Sign a contract for Company2Player contract (The signer is paying) |
+| send_contract_ptc       |  ```/company send_contract_ptc <owncompany> <player> <amount> <weeks> [reason] ```  | Send a contract request for Player2Company contract |
+| sign_contract_ptc       |  ```/company sign_contractptc ```  | Sign a contract for Player2Company contract (The signer is paying) |
+| get_contracts <stockname>      |  ```/company get_contracts ```  | Get a list of all pending contracts of a company |
+| sharebal (staff only)     |  ```/company sharebal ```  | Get how much the company is valued, purely on share sales |
 
