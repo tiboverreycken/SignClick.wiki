@@ -1,0 +1,1 @@
+Credits: [Credits](https://github.com/klanting/SignClick/wiki/Credits)
