@@ -36,3 +36,7 @@ Depending on the category parameter, different behaviour will occur.
 | get_contracts <stockname>      |  ```/company get_contracts ```  | Get a list of all pending contracts of a company |
 | sharebal (staff only)     |  ```/company sharebal ```  | Get how much the company is valued, purely on share sales |
 
+## Patents
+As a company you can design patents for gear. Using a patent and patent upgrades, you can design gear with special abilities.
+To later craft this gear, you will need to get a patent Paper. Combine this paper with the patented armor type (in crafting table), now you have some patent armor skeleton. If you add the needed items (based on the patent upgrades), with this skeleton in the crafting table, your wanted gear with special abilities, will be created
+
