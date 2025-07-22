@@ -3,7 +3,7 @@ To perform any company action you need the command ```/country <category>```.
 <br>
 Depending on the category parameter, different behaviour will occur.
 
-## Categories
+## Commands
 | Category              | Format | Description |
 | :---------------- | :------ | ----: |
 | guide        |  ```/company guide ```  | Get a simple high level guide about company management |
@@ -39,4 +39,9 @@ Depending on the category parameter, different behaviour will occur.
 ## Patents
 As a company you can design patents for gear. Using a patent and patent upgrades, you can design gear with special abilities.
 To later craft this gear, you will need to get a patent Paper. Combine this paper with the patented armor type (in crafting table), now you have some patent armor skeleton. If you add the needed items (based on the patent upgrades), with this skeleton in the crafting table, your wanted gear with special abilities, will be created
+
+## Research
+|                 Research Menu                  | Image UI |
+| :--: |:-: |
+| Companies can produce products. Before they are able to produce, they need to unlock those products. The products that can be unlocked using research depends on the company type. In the company menu, an option exists to go to the research menu. In the research menu you can allocate resources on researching a specific item. Based on the amount of resources alloacted the research will finish faster/slower but it requries a higher/lower cost. Conducting research will cost the company the given amount per hour.  | ![](https://raw.githubusercontent.com/klanting/SignClick/main/images/researchMenuProgress.png) |
 
